@@ -1,0 +1,130 @@
+/* MadiTrade Web — Design Tokens ("Obsidian Gold", "Midnight Blue", "Ivory") */
+:root,
+html[data-theme="obsidian"] {
+  --bg-base: #07080a;
+  --bg-elevated: #0e1015;
+  --bg-glow-1: #2f2512;
+  --bg-glow-2: #16202e;
+  --surface-1: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.025));
+  --surface-2: rgba(255, 255, 255, 0.045);
+  --surface-3: rgba(255, 255, 255, 0.08);
+  --surface-solid: #101218;
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-gold: rgba(233, 197, 106, 0.38);
+
+  --text-primary: #ece6d8;
+  --text-secondary: #98a1b0;
+  --text-muted: #7d8594;
+  --text-on-gold: #181206;
+
+  --gold: #e9c56a;
+  --gold-soft: rgba(233, 197, 106, 0.13);
+  --gold-grad: linear-gradient(135deg, #fff0bd 0%, #d9ae4c 52%, #8a6420 100%);
+  --gold-glow: 0 0 24px rgba(233, 197, 106, 0.16);
+
+  --up: #2ebd85;
+  --up-soft: rgba(46, 189, 133, 0.14);
+  --down: #f6465d;
+  --down-soft: rgba(246, 70, 93, 0.14);
+  --info: #4da3ff;
+  --info-soft: rgba(77, 163, 255, 0.14);
+  --liq: #a78bfa;
+  --liq-soft: rgba(167, 139, 250, 0.14);
+  --warn: #f5b747;
+  --warn-soft: rgba(245, 183, 71, 0.14);
+
+  --chart-bg: #080a0e;
+  --chart-grid: rgba(255, 255, 255, 0.05);
+  --chart-axis: #98a1b0;
+  --chart-cross: rgba(233, 197, 106, 0.55);
+
+  --radius-panel: 14px;
+  --radius-control: 9px;
+  --radius-sm: 6px;
+  --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.34);
+
+  --font-sans: Inter, "SF Pro Text", "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Segoe UI Mono", Menlo, Consolas, monospace;
+
+  --topbar-h: 54px;
+  --bottom-nav-h: 58px;
+  --t-fast: 140ms cubic-bezier(0.16, 1, 0.3, 1);
+  --t-med: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}
+
+html[data-theme="midnight"] {
+  --bg-base: #060b14;
+  --bg-elevated: #0c1424;
+  --bg-glow-1: #102a49;
+  --bg-glow-2: #1c1938;
+  --surface-1: linear-gradient(180deg, rgba(160, 200, 255, 0.06), rgba(160, 200, 255, 0.025));
+  --surface-2: rgba(140, 185, 255, 0.05);
+  --surface-3: rgba(140, 185, 255, 0.1);
+  --surface-solid: #0c1526;
+  --border: rgba(160, 200, 255, 0.11);
+  --border-strong: rgba(160, 200, 255, 0.2);
+  --border-gold: rgba(77, 163, 255, 0.42);
+  --text-primary: #e6eefc;
+  --text-secondary: #92a6c7;
+  --text-muted: #7688a8;
+  --text-on-gold: #07101f;
+  --gold: #6cb6ff;
+  --gold-soft: rgba(108, 182, 255, 0.14);
+  --gold-grad: linear-gradient(135deg, #cde6ff 0%, #5ea8f5 55%, #2a65a8 100%);
+  --chart-bg: #070d18;
+  --chart-grid: rgba(160, 200, 255, 0.06);
+  --chart-axis: #92a6c7;
+  --chart-cross: rgba(108, 182, 255, 0.55);
+  color-scheme: dark;
+}
+
+html[data-theme="ivory"] {
+  --bg-base: #f4f2ec;
+  --bg-elevated: #fbfaf6;
+  --bg-glow-1: #efe2be;
+  --bg-glow-2: #dde6f2;
+  --surface-1: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.78));
+  --surface-2: rgba(20, 22, 28, 0.035);
+  --surface-3: rgba(20, 22, 28, 0.075);
+  --surface-solid: #ffffff;
+  --border: rgba(24, 24, 28, 0.1);
+  --border-strong: rgba(24, 24, 28, 0.2);
+  --border-gold: rgba(150, 108, 28, 0.42);
+  --text-primary: #1a1814;
+  --text-secondary: #4e4a41;
+  --text-muted: #686257;
+  --text-on-gold: #181206;
+  --gold: #9a6f1d;
+  --gold-soft: rgba(154, 111, 29, 0.12);
+  --gold-grad: linear-gradient(135deg, #e8c76f 0%, #b88a2e 55%, #7e5917 100%);
+  --up: #0e7c54;
+  --up-soft: rgba(14, 124, 84, 0.12);
+  --down: #be263a;
+  --down-soft: rgba(190, 38, 58, 0.12);
+  --info: #1d64b8;
+  --info-soft: rgba(29, 100, 184, 0.12);
+  --liq: #6b46c1;
+  --liq-soft: rgba(107, 70, 193, 0.12);
+  --warn: #a0640a;
+  --warn-soft: rgba(160, 100, 10, 0.12);
+  --chart-bg: #fcfbf8;
+  --chart-grid: rgba(24, 24, 28, 0.06);
+  --chart-axis: #524d43;
+  --chart-cross: rgba(154, 111, 29, 0.5);
+  --shadow-panel: 0 6px 24px rgba(24, 20, 12, 0.06);
+  color-scheme: light;
+}
+
+/* Colorblind-safe palette (Blue / Orange) */
+html[data-cvd="true"] {
+  --up: #3b82f6;
+  --up-soft: rgba(59, 130, 246, 0.16);
+  --down: #f97316;
+  --down-soft: rgba(249, 115, 22, 0.16);
+}
+html[data-theme="ivory"][data-cvd="true"] {
+  --up: #1d4ed8;
+  --down: #c2410c;
+}

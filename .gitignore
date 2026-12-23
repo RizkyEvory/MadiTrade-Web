@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Konfigurasi rahasia & cache server PHP (jangan pernah diunggah ke GitHub)
+api/config.php
+api/cache/

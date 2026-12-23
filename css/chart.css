@@ -1,0 +1,136 @@
+/* MadiTrade Web — Chart Canvas & Drawing Toolbar Styles */
+.chart-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex-shrink: 0;
+}
+.chart-toolbar::-webkit-scrollbar { display: none; }
+
+.chart-regime-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 11.5px;
+  flex-shrink: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chart-stage {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  display: flex;
+  min-width: 0;
+  background: var(--chart-bg);
+}
+
+.draw-rail {
+  width: 38px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  background: var(--surface-solid);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 0;
+  gap: 4px;
+  overflow-y: auto;
+}
+
+.draw-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+.draw-btn:hover {
+  background: var(--surface-2);
+  color: var(--text-primary);
+}
+.draw-btn.active {
+  background: var(--gold-soft);
+  border-color: var(--border-gold);
+  color: var(--gold);
+}
+
+.chart-grid {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  gap: 1px;
+  background: var(--border);
+}
+.chart-grid.layout-1 { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.chart-grid.layout-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
+.chart-grid.layout-4 { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+
+.chart-cell {
+  position: relative;
+  background: var(--chart-bg);
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-cell.focused {
+  box-shadow: inset 0 0 0 1px var(--border-gold);
+}
+
+.chart-hud {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: calc(100% - 88px);
+}
+
+.chart-ohlc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.chart-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.equity-canvas {
+  display: block;
+  width: 100%;
+  height: 180px;
+  background: var(--chart-bg);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}

@@ -1,0 +1,50 @@
+# MadiTrade Web — Konfigurasi Apache untuk InfinityFree
+# Catatan: setelah diunggah, periksa kembali bahwa file ini tidak terhapus otomatis oleh hosting.
+
+Options -Indexes
+
+# Lindungi berkas sensitif dan berkas tersembunyi
+<FilesMatch "(^\.|config\.php$|\.sql$|\.md$|\.lock$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^api/cache(/|$) - [F,L]
+  RewriteRule ^api/config\.php$ - [F,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set X-Frame-Options "DENY"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+
+  # CSP ketat: mulai dengan Report-Only jika hosting menyisipkan skrip sendiri.
+  # Untuk akses HP satu Wi-Fi ke jembatan MT5, tambahkan alamat persisnya, contoh:
+  # http://192.168.1.10:8765
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; worker-src 'self' blob:; connect-src 'self' https://api.binance.com https://data-api.binance.vision wss://stream.binance.com:9443 wss://data-stream.binance.vision https://api.twelvedata.com https://finnhub.io https://api.gdeltproject.org https://fapi.binance.com https://api.alternative.me http://127.0.0.1:* http://localhost:*; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+
+  # Cache panjang untuk aset statis berversi (hemat hit InfinityFree)
+  <FilesMatch "\.(png|jpg|jpeg|svg|ico|webp|webmanifest)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "^sw\.js$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+AddType application/manifest+json .webmanifest
+AddType application/javascript .js .mjs

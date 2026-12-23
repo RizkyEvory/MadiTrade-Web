@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MadiTrade — Penguji Bawaan Browser</title>
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <div class="row-between">
+        <h2>Penguji Bawaan MadiTrade (Tanpa Framework)</h2>
+        <div class="row">
+          <a class="btn btn-sm" href="../index.html">← Kembali ke Terminal</a>
+          <button id="run-btn" class="btn btn-primary btn-sm">Jalankan Ulang</button>
+        </div>
+      </div>
+      <div id="summary" class="banner info">Menyiapkan pengujian…</div>
+      <div class="panel">
+        <div class="panel-body table-wrap">
+          <table class="dt">
+            <thead>
+              <tr><th>Kategori</th><th>Pengujian</th><th>Status</th><th>Detail</th></tr>
+            </thead>
+            <tbody id="results"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./runner.js"></script>
+  </body>
+</html>

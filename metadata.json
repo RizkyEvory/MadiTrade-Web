@@ -1,0 +1,6 @@
+{
+  "name": "MadiTrade Web",
+  "description": "Terminal analisa pasar multi-strategi (SMC & strategi teknikal), chart realtime Canvas 2D, backtest tanpa look-ahead, kalender ekonomi, berita, makro, dan jembatan baca-saja MT5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

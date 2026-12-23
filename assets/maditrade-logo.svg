@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF0BD"/>
+      <stop offset="55%" stop-color="#D9AE4C"/>
+      <stop offset="100%" stop-color="#8A6420"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="#12141A" stroke="#E9C56A" stroke-opacity="0.4" stroke-width="1.5"/>
+  <path d="M10.5 34V14h4.8l6.7 10.2L28.7 14h4.8v20h-4.4V21.5L23 31h-2l-6.1-9.5V34h-4.4z" fill="url(#gold)"/>
+  <text x="54" y="31" font-family="Inter, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" letter-spacing="0.4" fill="#ECE6D8">Madi<tspan fill="#E9C56A">Trade</tspan></text>
+</svg>
